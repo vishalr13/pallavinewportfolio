@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pallavi Thavkar — Java Developer</title>
+    <style>
+         :root {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --muted: #9aa4b2;
+            --accent: #6ee7b7
+        }
+        
+        * {
+            box-sizing: border-box
+        }
+        
+        body {
+            margin: 0;
+            font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+            color: #e6eef6;
+            background: linear-gradient(180deg, #071029 0%, #071a2a 100%);
+            -webkit-font-smoothing: antialiased
+        }
+        
+        .container {
+            max-width: 980px;
+            margin: 40px auto;
+            padding: 24px
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+        }
+        
+        header {
+            display: flex;
+            gap: 18px;
+            align-items: center
+        }
+        
+        .avatar {
+            width: 92px;
+            height: 92px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--accent), #60a5fa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: #042027;
+            font-size: 28px
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 22px
+        }
+        
+        .title {
+            color: var(--muted);
+            margin-top: 6px;
+            font-size: 14px
+        }
+        
+        .contact {
+            margin-left: auto;
+            text-align: right
+        }
+        
+        .chip {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 8px 12px;
+            border-radius: 999px;
+            margin-left: 6px;
+            font-size: 13px
+        }
+        
+        nav {
+            display: flex;
+            gap: 10px;
+            margin-top: 18px
+        }
+        
+        nav button {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            color: var(--muted);
+            padding: 8px 12px;
+            border-radius: 10px;
+            cursor: pointer
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 20px;
+            margin-top: 20px
+        }
+        
+        .section {
+            margin-bottom: 18px
+        }
+        
+        .section h3 {
+            margin: 0 0 8px 0;
+            color: #dbeafe
+        }
+        
+        p.lead {
+            color: var(--muted);
+            line-height: 1.5;
+            margin: 0
+        }
+        
+        ul.skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 0;
+            list-style: none;
+            margin: 0
+        }
+        
+        ul.skills li {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 8px 10px;
+            border-radius: 10px;
+            font-size: 13px
+        }
+        
+        .projects .proj {
+            padding: 12px;
+            border-radius: 10px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+            margin-bottom: 12px
+        }
+        
+        .proj h4 {
+            margin: 0 0 6px 0
+        }
+        
+        .btn-row {
+            display: flex;
+            gap: 10px;
+            margin-top: 12px
+        }
+        
+        .btn {
+            background: var(--accent);
+            border: none;
+            padding: 10px 14px;
+            border-radius: 10px;
+            color: #042027;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block
+        }
+        
+        .side-card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+            padding: 14px;
+            border-radius: 12px
+        }
+        
+        .meta {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 8px
+        }
+        
+        footer {
+            margin-top: 22px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px
+        }
+        
+        @media(max-width:880px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            .contact {
+                text-align: left;
+                margin-top: 8px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <header>
+                <div class="avatar">PT</div>
+                <div>
+                    <h1>Pallavi Thavkar</h1>
+                    <div class="title">Java Developer</div>
+                    <div class="meta">Experienced in Java, Spring Boot, REST APIs, JDBC, and small-scale system design</div>
+                </div>
+                <div class="contact">
+                    <div class="chip">📱 9970432258</div>
+                    <div class="chip">📍 Mankapur, Godhani Road, Zingabai Takli, Nagpur</div>
+                </div>
+            </header>
+
+            <nav>
+                <button onclick="scrollToSection('about')">About</button>
+                <button onclick="scrollToSection('skills')">Skills</button>
+                <button onclick="scrollToSection('projects')">Projects</button>
+                <button onclick="scrollToSection('education')">Education</button>
+                <a href="pallavi thavkar Resium.docx" download class="btn">Download Resume</a>
+            </nav>
+
+            <div class="grid">
+                <main>
+                    <section id="about" class="section">
+                        <h3>About</h3>
+                        <p class="lead">I am a passionate Java developer with hands-on experience building console and web-based applications. I enjoy writing clean, maintainable code and learning new technologies. My current focus includes Spring Boot, RESTful APIs,
+                            and data persistence.</p>
+                    </section>
+
+                    <section id="skills" class="section">
+                        <h3>Skills</h3>
+                        <ul class="skills">
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>JDBC / Hibernate</li>
+                            <li>HTML / CSS / JavaScript</li>
+                            <li>Git</li>
+                            <li>Oracle SQL PL SQL</li>
+                        </ul>
+                    </section>
+
+                    <section id="projects" class="section projects">
+                        <h3>Projects</h3>
+
+                        <div class="proj">
+                            <h4>Student Management System (Console)</h4>
+                            <div class="meta">CRUD, grade calculations, sorting/filtering, validation, file persistence</div>
+                            <p class="lead">A console-based Java application that manages student records, calculates grades, and persists data to local files.</p>
+                        </div>
+
+                        <div class="proj">
+                            <h4>Port folio website</h4>
+                            <p class="lead">A small use html css JavaScript deployment vercel .</p>
+                        </div>
+
+                    </section>
+
+                    <section id="education" class="section">
+                        <h3>Education</h3>
+                        <p class="lead">Diploma — Electronics and Telecommunication<br/>Guru Nanak College of Polytechnic, Aug 2015 – May 2016</p>
+                        <p class="lead">BTECH — Electronics and communication<br/>Gaikwad Patil Collage of Enginnering, Jun 2021 – Jun 2023</p>
+                    </section>
+
+                </main>
+
+                <aside>
+                    <div class="side-card">
+                        <h3>Contact</h3>
+                        <p class="meta">Phone: <strong>9970432258</strong></p>
+                        <p class="meta">Address: <strong>Mankapur, Godhani Road, Zingabai Takli, Nagpur</strong></p>
+                        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+                            <button class="btn" onclick="copyPhone()">Copy Phone</button>
+                            <button class="btn" onclick="copyAddress()">Copy Address</button>
+                        </div>
+                    </div>
+
+                    <div style="height:14px"></div>
+
+                    <div class="side-card">
+                        <h3>Quick Info</h3>
+                        <p class="meta">Open to junior/mid-level Java roles. Available for remote or on-site in Nagpur.</p>
+                    </div>
+                </aside>
+            </div>
+
+            <footer>
+                © Pallavi Thavkar — Java Developer • Built with HTML/CSS/JS
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        function copyPhone() {
+            navigator.clipboard.writeText('9970432258').then(() => alert('Phone number copied to clipboard'))
+        }
+
+        function copyAddress() {
+            navigator.clipboard.writeText('Mankapur, Godhani Road, Zingabai Takli, Nagpur').then(() => alert('Address copied to clipboard'))
+        }
+    </script>
+</body>
+
+</html>
